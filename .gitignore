@@ -1,0 +1,18 @@
+*.exe
+*.out
+*.o
+*.obj
+*.lib
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.exp
+*.def
+*.manifest
+# Editor settings (contain local machine paths)
+.vscode/
+
+# Scratch files
+temp.md
